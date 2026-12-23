@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hand Blocks</title>
+  <meta name="description" content="Pick up and stack 3D building blocks with your bare hands, using your webcam.">
+  <meta name="theme-color" content="#9fd0e6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='17' width='12' height='12' rx='2' fill='%232467c9'/%3E%3Crect x='17' y='17' width='12' height='12' rx='2' fill='%23f6a81c'/%3E%3Crect x='10' y='3' width='12' height='12' rx='2' fill='%23e4472f'/%3E%3C/svg%3E">
+</head>
+<body data-mode="intro">
+  <canvas id="stage" aria-label="3D building board"></canvas>
+
+  <div class="play">
+    <p id="hint" role="status"></p>
+    <figure id="cam"><canvas id="preview" width="320" height="240" aria-label="Camera preview"></canvas></figure>
+    <button id="camera" class="chip">Use my hands</button>
+    <nav aria-label="Actions">
+      <button id="undo" class="chip" data-pinch>Undo</button>
+      <button id="clear" class="chip" data-pinch>Clear</button>
+      <button id="sound" class="chip" data-pinch>Sound on</button>
+    </nav>
+    <div id="colors" role="group" aria-label="Block colour"></div>
+  </div>
+  <p id="toast" role="status"></p>
+
+  <main id="intro">
+    <h1>Hand Blocks</h1>
+    <p class="lead">Build in 3D with your bare hands. Your webcam watches your fingers, and the blocks follow.</p>
+    <dl>
+      <dt>Pinch</dt><dd>thumb and finger together to pick up a block</dd>
+      <dt>Open</dt><dd>your fingers to drop it into place</dd>
+      <dt>Twist</dt><dd>your wrist to turn it</dd>
+    </dl>
+    <button id="start">Turn on camera</button>
+    <button id="mouse">Play with the mouse</button>
+    <p id="problem" role="alert"></p>
+    <p class="note">Video stays on this device. Nothing is recorded or uploaded.</p>
+  </main>
+
+  <video id="video" playsinline muted></video>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

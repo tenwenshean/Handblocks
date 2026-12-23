@@ -62,6 +62,8 @@ Open the address it prints, usually http://localhost:5173. Browsers only allow t
 
 ## Deploy to Vercel
 
+Every push to `main` updates the live site automatically. To deploy your own copy by hand:
+
 ```sh
 npx vercel login
 npx vercel --prod

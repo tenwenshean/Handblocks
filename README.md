@@ -2,11 +2,13 @@
 
 Build with 3D blocks using your bare hands. Your webcam tracks your fingers: pinch to pick a block up, open your fingers to drop it.
 
+**[Play it now](https://hand-blocks-ivory.vercel.app)**
+
 Video is processed in your browser. It is never recorded or uploaded.
 
 ## Play
 
-1. Open the game in Chrome or Edge on a computer with a webcam.
+1. Open [the game](https://hand-blocks-ivory.vercel.app) in Chrome or Edge on a computer with a webcam.
 2. Click **Turn on camera** and allow camera access. The first load downloads about 20 MB.
 3. Hold one hand up where the small camera preview can see it. White dots appear on your fingers when it is tracked.
 4. Move your hand until the ring is over a block, then pinch your thumb and index finger together.
